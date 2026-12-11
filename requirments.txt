@@ -14,6 +14,10 @@ matplotlib
 pandas
 openpyxl
 jq
+google-genai 
+langchain-google-genai
+langchain-google-vertexai
+langchain_classic
 
 ## Embeddings
 
