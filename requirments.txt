@@ -23,3 +23,8 @@ langchain_classic
 
 langchain-huggingface
 rank_bm25
+
+
+## Langgraph
+langgraph
+langchain-core
