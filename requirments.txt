@@ -28,3 +28,6 @@ rank_bm25
 ## Langgraph
 langgraph
 langchain-core
+
+arxiv
+wikipedia
