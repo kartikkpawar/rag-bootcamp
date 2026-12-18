@@ -30,3 +30,5 @@ langchain-core
 
 arxiv
 wikipedia
+
+langgraph_supervisor
