@@ -32,3 +32,8 @@ arxiv
 wikipedia
 
 langgraph_supervisor
+
+
+neo4j
+langchain-neo4j
+langchain-ollama
